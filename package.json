@@ -1,0 +1,40 @@
+{
+  "name": "opencode-sound-alert",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that plays pleasant Windows notification sounds when the AI is waiting for your input",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ai",
+    "notification",
+    "sound",
+    "alert",
+    "windows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "files": [
+    "src/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/opencode-sound-alert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/opencode-sound-alert/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/opencode-sound-alert#readme"
+}
