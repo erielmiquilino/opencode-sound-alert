@@ -4,7 +4,7 @@
 
 [![npm version](https://img.shields.io/npm/v/opencode-sound-alert)](https://www.npmjs.com/package/opencode-sound-alert)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)](https://github.com/YOUR_USERNAME/opencode-sound-alert)
+[![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)](https://github.com/erielmiquilino/opencode-sound-alert)
 
 ---
 

@@ -11,7 +11,10 @@
     "alert",
     "windows"
   ],
-  "author": "",
+  "author": {
+    "name": "Eriel Miquilino",
+    "url": "https://github.com/erielmiquilino"
+  },
   "license": "MIT",
   "main": "src/index.ts",
   "files": [
@@ -31,10 +34,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/opencode-sound-alert.git"
+    "url": "git+https://github.com/erielmiquilino/opencode-sound-alert.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/opencode-sound-alert/issues"
+    "url": "https://github.com/erielmiquilino/opencode-sound-alert/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/opencode-sound-alert#readme"
+  "homepage": "https://github.com/erielmiquilino/opencode-sound-alert#readme"
 }

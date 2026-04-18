@@ -7,7 +7,7 @@ Thank you for your interest in contributing! 🎉
 1. **Fork** the repository on GitHub
 2. **Clone** your fork locally:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/opencode-sound-alert.git
+   git clone https://github.com/erielmiquilino/opencode-sound-alert.git
    cd opencode-sound-alert
    ```
 3. Install dependencies (requires [Bun](https://bun.sh)):
@@ -50,7 +50,7 @@ $play = { param($f) (New-Object Media.SoundPlayer "$env:WINDIR\Media\$f").PlaySy
 
 ## Reporting Issues
 
-Open an issue and include:
+- Open an issue at https://github.com/erielmiquilino/opencode-sound-alert/issues and include:
 - OpenCode version (`opencode --version`)
 - Windows version
 - What you expected vs what happened
